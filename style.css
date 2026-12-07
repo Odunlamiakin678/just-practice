@@ -1,0 +1,29 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+
+.container{
+    background-color:greenyellow;
+    border-radius: 15px;
+    height:60px;
+}
+
+.container a{
+    text-decoration:none;
+}
+
+.container .link-layout{
+    padding-left: 20px;
+    padding-top: 12px;
+}
+
+.container .image-layout{
+    display: flex;
+    justify-content: end;
+    padding-right: 2px;
+    border-top: 1px;
+    padding-top: 0%;
+    padding: 0 5px 5px 0;
+
+}
